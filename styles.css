@@ -305,7 +305,7 @@ em { color: var(--orange); font-style: normal; }
 @keyframes spin-in { from { opacity: 0; transform: rotate(-25deg) scale(.7); } }
 @keyframes draw { from { transform: scaleX(0); } }
 @media (min-width: 900px) {
-  .hero-logo { margin-left: -2.5rem; }
+  .hero-logo { margin-left: 0; }
   .hero-title { transform: translateX(8%); }
 }
 
